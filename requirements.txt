@@ -1,0 +1,11 @@
+# --- Database access (mongo/*.py, api/, etl/) ---
+pymongo>=4.9                # MongoDB + GridFS (gridfs module ships with pymongo)
+psycopg[binary,pool]>=3.2   # PostgreSQL (psycopg 3) + connection pool
+
+# --- Backend API (api/) ---
+fastapi>=0.110              # pulls in pydantic, starlette
+uvicorn[standard]>=0.29     # runs FastAPI on port 8000
+
+# --- Integration tests (tests/) ---
+pytest>=8.0
+httpx>=0.27                 # calls the real API in tests
